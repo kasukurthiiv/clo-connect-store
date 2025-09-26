@@ -1,0 +1,12 @@
+.header {
+  background: black;
+}
+
+.header-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00FFC8;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 1px;
+   max-width: 1200px;
+}
